@@ -1,0 +1,23 @@
+{
+  "passed": false,
+  "mean_best_val": null,
+  "sd_best_val": null,
+  "minimum_mean": 0.6257769053481665,
+  "sd_rule": "sample SD ddof=1 <0.03",
+  "plateau_rule": "cummax[-1]-cummax[-21] <0.01",
+  "no_empty_rule": "epoch>=2: val_dice>0 and val_pos_frac>0",
+  "best_epoch_rule": "best_epoch>=30",
+  "test_inference": false,
+  "round_complete": false,
+  "completed_seeds": [
+    0,
+    1
+  ],
+  "incomplete_seeds": [
+    2
+  ],
+  "reason": "Failed criterion1 conclusively in completed seeds0/1; separate seed2 technical I/O interruption",
+  "user_direction": "Count round1 as failed and continue round2/round3; no round1 restart",
+  "scientific_round": 1,
+  "technical_interruption": "WinError5 history.tmp -> history.csv at epoch54"
+}

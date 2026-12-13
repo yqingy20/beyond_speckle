@@ -1,0 +1,7 @@
+image_id,delta,group_id,class_label,comparison,metric,analysis_role,case_type,within_rule_rank,display_seed,abs_delta
+benign_337,0.22057562265696204,grp_e9c235cc8c88,benign,E3-E0,dice,primary,improved,1,0,
+benign_367,0.15961194738037535,grp_06593d5419c3,benign,E3-E0,dice,primary,improved,2,0,
+benign_349,-0.5398988148507745,grp_58b0e1e8467c,benign,E3-E0,dice,primary,worsened,1,0,
+benign_361,-0.2927044845190906,grp_bc73516c18f8,benign,E3-E0,dice,primary,worsened,2,0,
+benign_161,0.0009348665540523271,grp_a94fe643fdae,benign,E3-E0,dice,primary,near_zero,1,0,0.0009348665540523271
+benign_43,-0.0012461377629165993,grp_f1ba7af240b7,benign,E3-E0,dice,primary,near_zero,2,0,0.0012461377629165993

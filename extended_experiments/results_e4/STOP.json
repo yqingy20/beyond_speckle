@@ -1,0 +1,11 @@
+{
+  "reason": "E0 five-epoch GPU reproduction exceeded preregistered0.001",
+  "comparison": {
+    "passed": false,
+    "max_abs_val_dice_difference": 0.01924472102258945,
+    "threshold": 0.001,
+    "seconds_excluded_from_gate": true
+  },
+  "E4_runs_started": 0,
+  "test_inference": false
+}

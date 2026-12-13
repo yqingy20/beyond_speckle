@@ -1,0 +1,4 @@
+feature,yishan_q33,yishan_q67,teammate_q33,teammate_q67,reason
+contrast,0.9205983244665088,1.5785515947236006,1.0157845305519142,1.7270561038734458,Different definitions/units; retain frozen Yishan train cuts
+speckle_proxy,0.044572750887019,0.0567983947988805,11.789205551147461,14.803403854370115,Different definitions/units; retain frozen Yishan train cuts
+boundary_sharpness,0.0313182852575192,0.0478476690555085,7.986162185668944,12.201155662536621,Different definitions/units; retain frozen Yishan train cuts

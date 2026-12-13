@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+__MACOSX/
+# Raw BUSI download (re-download from Zenodo; see README)
+data/downloads/
+data/raw/
+runs/

@@ -1,0 +1,4 @@
+case_rule,available,reason,image_id,group_id,image_mean_delta
+Largest gain,True,positive-effect case,benign_337,grp_e9c235cc8c88,0.220575622656962
+Largest loss,True,negative-effect case,benign_349,grp_58b0e1e8467c,-0.5398988148507745
+Nearest zero,True,nearest-zero case,benign_161,grp_a94fe643fdae,0.0009348665540523

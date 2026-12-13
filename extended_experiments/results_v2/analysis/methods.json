@@ -1,0 +1,101 @@
+{
+  "bootstrap": {
+    "repetitions": 5000,
+    "rng_seed": 20261203,
+    "statistic": "image mean of seed-averaged deltas",
+    "unit": "image"
+  },
+  "content_group_sensitivity": "uniform group resampling; retain all images; image-weighted statistic",
+  "descriptors": {
+    "descriptor_units": "intensity/255; gradients per pixel at each stated scale",
+    "direct_float_diagnostic": "diagnostic_float_boundary_gradient uses exact pooled normalized intensities; excluded from frozen feature/correlation tables",
+    "feature_source": "..\\Yishan\\src\\analysis\\features.py",
+    "feature_source_sha256": "0920442ddce3bc364257146c00a3b2fad364063b43ee6b575daa240f7c9808e3",
+    "frozen_e0_sha256": "4af8ac984bfa0ca9ffd4721ff0d328419dd4adb62db77037c6cf581c8071dbee",
+    "frozen_e0_source": "..\\Yishan\\results\\analysis_v2\\features_e0_e3.csv",
+    "frozen_train_bins_sha256": "82aa6a71c65a7dac5ad6d422725551026044364615924f3eec11968977b6b448",
+    "frozen_train_bins_source": "..\\Yishan\\results\\analysis\\feature_bins_train.json",
+    "mask_rule": "nearest-neighbor mask resize for descriptor sensitivity; model target unchanged at letterbox256",
+    "opencv_runtime": "4.11.0",
+    "patch_rule": "frozen 16x16 pixels at each scale; no retuning; missingness reported",
+    "pooled_intensity_rule": "exact avg_pool intensity then nearest-even uint8 requantization for frozen API",
+    "scales": [
+      "native",
+      "letterbox256",
+      "learned_stem1",
+      "learned_stem4"
+    ],
+    "train_bins": {
+      "boundary_sharpness": {
+        "n_train_valid": 430,
+        "q33": 0.03131828525751921,
+        "q67": 0.04784766905550855
+      },
+      "contrast": {
+        "n_train_valid": 430,
+        "q33": 0.9205983244665088,
+        "q67": 1.5785515947236006
+      },
+      "speckle_proxy": {
+        "n_train_valid": 430,
+        "q33": 0.04457275088701903,
+        "q67": 0.05679839479888057
+      }
+    }
+  },
+  "manifest_sha256": "aa615b2ceddd19813552f9c603ddad1849d70e6260a986db8c78795f1305fef3",
+  "metric_source_sha256": "a4daf04c94856707041c5cea3af47073dbbf5dbbccc10a60cbf01ba79f1b11ce",
+  "primary": "selected run IDs only",
+  "recipe_acceptance": {
+    "deviation": "Prespecified criterion1 not satisfied: seed1 epoch2 had zero validation Dice and zero positive fraction during warmup (lr0.0002).",
+    "environment_v2_sha256": "6973c1e3b5694adbdc493524f90eeebde229f96135618c371cb6ee485644a671",
+    "final_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "grid_final_collapse_policy": "Retain all actual runs, including all-background or collapsed runs. Use actual best_val in mean validation selection and all analyses. No retraining, seed substitution or deletion for scientific failure.",
+    "mean_best_val": 0.7582548396404518,
+    "no_test_selection": true,
+    "other_criteria_satisfied": true,
+    "recipe": {
+      "batch": 16,
+      "code": "f6ab3fce98c34d6a32839d19cb6f500462af136721a49a58ddff897f1a1a8d56",
+      "device": "cuda",
+      "epochs": 150,
+      "grad_clip": 1.0,
+      "lr": 0.0003,
+      "manifest": "aa615b2ceddd19813552f9c603ddad1849d70e6260a986db8c78795f1305fef3",
+      "min_epochs": 30,
+      "numpy": "1.26.4",
+      "opencv": "4.11.0",
+      "patience": 30,
+      "python": "3.12.10",
+      "schedule": "cosine",
+      "stem": 1,
+      "threads": 2,
+      "torch": "2.2.2+cu121",
+      "warmup": 3,
+      "weight_decay": 0.01,
+      "width": 16
+    },
+    "recipe_determined_on": "E0 train/validation only",
+    "sd_best_val": 0.0032731049602998676,
+    "selection_seeds": [
+      0,
+      1,
+      2
+    ],
+    "source": "recipe_acceptance_deviation.json",
+    "source_sha256": "9da69459a31fdc5660fab55bf39b24612bc6fcf2f4bc582e6d3ab2c4acd7bd7b",
+    "strict_pilot_passed": false,
+    "user_approved": true,
+    "user_decision": "Accept round 3 recipe"
+  },
+  "secondary": "all evaluated matched configurations, locked selection seeds",
+  "seed_interval": "paired-seed Student t, ddof=1, 95%",
+  "selection_locked_sha256": "10e7ca56b6bd316da9996578a8c874f2db906f7387a85bd46a9f7bcb034438c1",
+  "training_stability": "all runs retained; empty iff val_pos_frac==0; terminal duration descriptive, not an exclusion"
+}

@@ -1,0 +1,50 @@
+{
+  "user_approved": true,
+  "user_decision": "Approve the E0 GPU reproduction discrepancy as a documented deviation and continue the unchanged fixed-recipe E4 study",
+  "approved_utc": "2026-12-12T16:18:10.028736+00:00",
+  "user_rationale": "The original roughly1e-3 gate did not reflect the existing same-hardware repeated-training baseline; CPU bitwise tests establish unchanged E0 implementation",
+  "recomputed_from_histories": true,
+  "baseline": [
+    {
+      "seed": 0,
+      "first5_max_abs_difference": 0.039348364440252914,
+      "pilot_best_val": 0.75889109627707,
+      "grid_best_val": 0.7553475223704169,
+      "best_val_abs_difference": 0.0035435739066530525,
+      "identical_config": true,
+      "code": "f6ab3fce98c34d6a32839d19cb6f500462af136721a49a58ddff897f1a1a8d56",
+      "pilot_history_sha256": "2d601b74d6b3292918cc5fcd55d76a01c5360f0e900d941a13456c3c5638420c",
+      "grid_history_sha256": "1abe3c149628177a77feacb1f7656ba9b51805266584be613c3e6667b185ac13"
+    },
+    {
+      "seed": 1,
+      "first5_max_abs_difference": 0.0531202787794367,
+      "pilot_best_val": 0.7547103202732447,
+      "grid_best_val": 0.7616118254549896,
+      "best_val_abs_difference": 0.006901505181744927,
+      "identical_config": true,
+      "code": "f6ab3fce98c34d6a32839d19cb6f500462af136721a49a58ddff897f1a1a8d56",
+      "pilot_history_sha256": "e1ed33f831d20d425a064b14196036036f04ca2056a0a82c587635ecd9cb73dd",
+      "grid_history_sha256": "be05392af71e83206dff3d80be9664faf22c1c2c8d321c4a99c71e2c9cdcbdb9"
+    },
+    {
+      "seed": 2,
+      "first5_max_abs_difference": 0.01766198318583667,
+      "pilot_best_val": 0.7611631023710407,
+      "grid_best_val": 0.7567200251594999,
+      "best_val_abs_difference": 0.004443077211540802,
+      "identical_config": true,
+      "code": "f6ab3fce98c34d6a32839d19cb6f500462af136721a49a58ddff897f1a1a8d56",
+      "pilot_history_sha256": "6edfc1f39218dd92465253f56090585cdfce10867fe5f6979fd9aa5c2d61284f",
+      "grid_history_sha256": "49e612f0f5ddd67cf1eda8e9d1c9cda5befa1252a0fa5400aef304156fb3023e"
+    }
+  ],
+  "max_first5_baseline_difference": 0.0531202787794367,
+  "max_best_val_difference": 0.006901505181744927,
+  "approved_reproduction_difference": 0.01924472102258945,
+  "original_stop_sha256": "342a511b66d3f57c4701d2cd448676c7975c8b9cca5109899a38d0fb5c8e9259",
+  "reproduction_comparison_sha256": "d91f6d659c3e0bc8bc095d201825da4d59c26bc009ade594e1f27df4ab404b8b",
+  "previous_plan_sha256": "788dc3e1d6c9083bbc6224b7ac2501643c27d75ccf8a765607ad8c6b342222c0",
+  "training_math_recipe_structure_unchanged": true,
+  "no_v2_retraining_or_mutation": true
+}

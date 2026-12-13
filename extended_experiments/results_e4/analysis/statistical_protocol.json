@@ -1,0 +1,19 @@
+{
+  "E4_PLAN_sha256": "4f28a0a257e1124bb4ef4b10c42869fd82355c07836b5e7bc1e0298ebd09cf14",
+  "E4_LOCK_sha256": "101ea91ed531bf9204e1a3b240e276851a0fb354163fa8e75ab139c85f3984ee",
+  "baseline_summary_max_error": 3.3306690738754696e-16,
+  "matched_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "bootstrap": "Independent image and matched-seed axes, replacement,5000,RNG20261203,percentile95%",
+  "ordering": "sorted image_id and seed; fresh fixed RNG for each comparison/subset/split",
+  "image_sensitivity": "same image draws, average all original paired seeds",
+  "seed_sensitivity": "paired seed means, Student t df4",
+  "scope": "Conditional on chosen fixed configurations and this dataset; no configuration/recipe-selection uncertainty; five seeds only",
+  "baseline_source": "Immutable selected runIDs from results_v2; no baseline training/inference",
+  "protected_files_checked": 6669
+}

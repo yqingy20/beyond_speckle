@@ -1,0 +1,4 @@
+feature,positive_seed_medians,negative_seed_medians,zero_seed_medians,missing_seed_medians,minimum_seed_median,maximum_seed_median
+boundary_sharpness,0,5,0,0,-0.4472422104533523,-0.033171752736275276
+contrast,0,5,0,0,-0.15800783354962283,-0.02824283080345366
+speckle_proxy,0,5,0,0,-0.4738121641317153,-0.06800790923427334

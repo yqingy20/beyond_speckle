@@ -1,0 +1,162 @@
+image_a,image_b,exact_gray_pixels,exact_hflip_pixels,comparison,phash_distance,dhash_distance,global_ssim_128,decision,reviewer,basis
+benign_1,benign_318,False,False,direct,2,4,0.95655,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_10,benign_327,False,False,direct,2,1,0.978901,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_102,benign_121,False,False,direct,10,22,0.693687,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_105,benign_156,False,False,direct,2,3,0.982433,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_108,benign_114,False,False,direct,8,7,0.928977,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_108,benign_61,False,False,direct,10,8,0.868819,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_108,benign_94,False,False,direct,8,3,0.947216,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_11,benign_328,False,False,direct,4,4,0.834073,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_110,benign_158,False,False,direct,6,7,0.948728,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_114,benign_116,False,False,direct,8,10,0.920886,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_114,benign_94,False,False,direct,10,8,0.884984,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_116,benign_119,False,False,direct,6,12,0.951203,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_119,benign_122,False,False,direct,6,3,0.951886,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_12,benign_329,False,False,direct,4,2,0.954662,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_125,benign_126,False,False,direct,10,15,0.837512,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_127,benign_37,False,False,direct,0,1,0.980749,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_128,benign_30,False,False,direct,2,5,0.960381,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_129,benign_44,False,False,direct,2,2,0.976322,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_13,benign_330,False,False,direct,2,1,0.987676,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_130,benign_33,False,False,direct,6,4,0.936059,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_131,benign_42,False,False,direct,2,4,0.970582,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_131,malignant_51,False,False,direct,2,0,0.98949,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_132,benign_38,False,False,direct,2,5,0.958342,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_133,benign_51,False,False,direct,2,5,0.983532,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_134,benign_52,False,False,direct,4,6,0.952814,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_135,benign_430,False,False,direct,10,21,0.694449,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_136,benign_50,False,False,direct,2,2,0.946896,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_138,benign_60,False,False,direct,4,1,0.956268,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_139,benign_157,False,False,direct,0,2,0.988882,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_139,benign_65,False,False,direct,0,2,0.983973,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_139,benign_99,False,False,direct,2,1,0.961385,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_14,benign_331,False,False,direct,0,3,0.871027,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_15,benign_332,False,False,direct,0,3,0.907528,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_150,benign_19,False,False,direct,2,9,0.925742,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_151,benign_16,False,False,direct,2,4,0.913999,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_152,benign_18,False,False,direct,0,0,0.995935,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_154,benign_21,False,False,direct,10,4,0.776088,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_155,benign_96,False,False,direct,4,5,0.953257,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_157,benign_65,False,False,direct,0,0,0.968449,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_157,benign_99,False,False,direct,2,1,0.938592,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_164,benign_85,False,False,direct,0,0,0.977501,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_164,malignant_52,False,False,direct,2,1,0.916331,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_17,benign_425,False,False,direct,2,1,0.968788,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_177,benign_35,False,False,direct,0,1,0.950531,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_197,benign_81,False,False,direct,6,4,0.958014,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_199,benign_248,False,False,direct,4,4,0.918006,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_2,benign_319,False,False,direct,2,3,0.872905,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_200,benign_274,False,False,direct,4,1,0.911184,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_200,benign_290,False,False,direct,4,2,0.877111,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_201,benign_302,False,False,direct,6,2,0.909195,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_202,benign_301,False,False,direct,2,3,0.981705,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_203,benign_273,False,False,direct,0,0,0.985074,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_203,benign_289,False,False,direct,2,0,0.992249,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_204,benign_249,False,False,direct,0,1,0.989617,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_204,benign_282,False,False,direct,2,5,0.964616,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_205,benign_262,False,False,direct,4,6,0.850931,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_206,benign_303,False,False,direct,2,2,0.967871,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_207,benign_256,False,False,direct,2,4,0.875014,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_208,benign_291,False,False,direct,4,0,0.940734,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_209,benign_275,False,False,direct,4,2,0.967717,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_209,benign_297,False,False,direct,4,1,0.964245,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_210,benign_298,False,False,direct,0,3,0.982302,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_211,benign_254,False,False,direct,2,5,0.984268,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_213,benign_253,False,False,direct,4,7,0.783509,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_214,benign_260,False,False,direct,2,4,0.800891,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_214,benign_281,False,False,direct,4,3,0.781781,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_215,benign_270,False,False,direct,0,2,0.915324,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_216,benign_265,False,False,direct,2,3,0.919376,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_217,benign_268,False,False,direct,2,2,0.945822,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_218,benign_296,False,False,direct,0,0,0.98391,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_219,benign_272,False,False,direct,4,7,0.947137,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_220,benign_271,False,False,direct,2,1,0.849097,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_221,benign_246,False,False,direct,8,4,0.680611,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_222,benign_267,False,False,direct,0,5,0.944119,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_223,benign_257,False,False,direct,2,3,0.932489,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_224,benign_304,False,False,direct,4,6,0.940512,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_225,benign_292,False,False,direct,2,2,0.96754,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_225,benign_293,False,False,direct,2,3,0.951072,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_226,benign_263,False,False,direct,0,2,0.99027,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_226,benign_278,False,False,direct,2,2,0.95519,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_227,benign_250,False,False,direct,2,1,0.903855,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_228,benign_306,False,False,direct,2,3,0.991779,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_229,benign_259,False,False,direct,4,3,0.974329,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_229,benign_280,False,False,direct,4,2,0.942894,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_230,benign_252,False,False,direct,2,2,0.855321,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_231,benign_295,False,False,direct,2,0,0.930374,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_232,benign_276,False,False,direct,2,1,0.975123,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_232,benign_287,False,False,direct,2,1,0.971079,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_233,benign_299,False,False,direct,0,1,0.998807,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_234,benign_261,False,False,direct,0,2,0.978363,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_235,benign_294,False,False,direct,0,3,0.987872,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_236,benign_247,False,False,direct,2,3,0.916516,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_237,benign_264,False,False,direct,4,6,0.868665,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_238,benign_300,False,False,direct,2,0,0.975009,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_239,benign_258,False,False,direct,2,3,0.933605,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_240,benign_255,False,False,direct,4,3,0.928262,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_240,benign_277,False,False,direct,2,4,0.931194,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_241,benign_266,False,False,direct,2,1,0.916687,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_241,benign_279,False,False,direct,0,1,0.938304,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_242,benign_288,False,False,direct,4,3,0.917401,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_244,benign_251,False,False,direct,6,3,0.857759,group,visual review,visual review: conservative content grouping; patient identity not established
+benign_245,benign_305,False,False,direct,4,1,0.914613,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_249,benign_282,False,False,direct,2,4,0.974811,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_255,benign_277,False,False,direct,2,1,0.966854,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_259,benign_280,False,False,direct,0,1,0.970957,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_260,benign_281,False,False,direct,4,3,0.90434,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_263,benign_278,False,False,direct,2,2,0.96795,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_266,benign_279,False,False,direct,2,0,0.97546,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_273,benign_289,False,False,direct,2,0,0.991399,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_274,benign_290,False,False,direct,0,1,0.960349,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_275,benign_297,False,False,direct,0,1,0.986099,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_276,benign_287,False,False,direct,2,0,0.988457,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_284,benign_285,False,False,direct,2,3,0.99539,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_292,benign_293,False,False,direct,2,3,0.969703,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_3,benign_320,False,False,direct,2,1,0.990501,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_307,benign_419,False,False,direct,4,4,0.947738,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_309,benign_422,False,False,direct,0,2,0.97655,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_310,benign_423,False,False,direct,2,1,0.976132,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_312,benign_421,False,False,direct,0,5,0.97673,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_316,benign_426,False,False,direct,2,2,0.982982,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_322,benign_5,False,False,direct,0,1,0.971585,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_323,benign_6,False,False,direct,2,2,0.92928,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_324,benign_7,False,False,direct,2,4,0.95991,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_325,benign_8,False,False,direct,0,2,0.957466,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_326,benign_9,False,False,direct,4,1,0.941681,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_333,malignant_77,False,False,direct,4,2,0.915146,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_395,benign_411,False,False,direct,2,1,0.981363,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_396,benign_413,False,False,direct,2,6,0.980876,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_399,malignant_93,False,False,direct,0,3,0.991584,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_400,benign_412,False,False,direct,2,0,0.987336,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_404,benign_415,False,False,direct,8,3,0.941973,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_406,malignant_94,False,False,direct,2,0,0.910422,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_42,malignant_51,False,False,direct,0,4,0.990401,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_433,malignant_145,True,False,direct,0,0,1.0,group,visual review,exact decoded grayscale pixels
+benign_61,benign_94,False,False,direct,2,5,0.928677,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_65,benign_99,False,False,direct,2,1,0.957198,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+benign_85,malignant_52,False,False,direct,2,1,0.936052,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_10,malignant_112,False,False,direct,2,1,0.827211,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_109,malignant_13,False,False,direct,4,4,0.890685,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_110,malignant_12,False,False,direct,4,5,0.887298,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_111,malignant_15,False,False,direct,6,2,0.9089,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_114,malignant_123,False,False,direct,4,12,0.84102,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_114,malignant_14,False,False,direct,4,10,0.850161,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_116,malignant_18,False,False,direct,0,5,0.997562,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_118,malignant_119,False,False,direct,4,3,0.96157,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_123,malignant_14,False,False,direct,2,2,0.946751,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_128,malignant_129,False,False,direct,10,16,0.868671,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_139,malignant_207,False,False,direct,8,22,0.870823,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_17,malignant_88,False,False,direct,2,1,0.971701,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_27,malignant_28,False,False,direct,10,10,0.904515,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_34,malignant_92,False,False,direct,4,5,0.961024,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_39,malignant_42,False,False,direct,8,2,0.948268,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_4,malignant_5,False,False,direct,4,3,0.997655,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_6,malignant_7,False,False,direct,8,7,0.959167,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_6,malignant_8,False,False,direct,6,6,0.959786,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_6,malignant_9,False,False,direct,6,10,0.95848,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_7,malignant_8,False,False,direct,6,1,0.9821,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_7,malignant_9,False,False,direct,6,3,0.98113,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_8,malignant_9,False,False,direct,0,4,0.988767,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks
+malignant_85,malignant_86,False,False,direct,10,11,0.792197,group,visual review,visual review: conservative content grouping; patient identity not established
+malignant_96,malignant_97,False,False,direct,2,2,0.970977,group,visual review,visual review: corresponding lesion/tissue/annotation landmarks

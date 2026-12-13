@@ -1,0 +1,4 @@
+seed,epochs,best_val,best_epoch,nonfinite_free,empty_epochs_after1,empty_epoch_count,final20_cumulative_best_gain,seed_passed,minimum_mean,round_passed,run_completed,best_status,observed_partial_three_seed_mean,observed_partial_three_seed_sd
+0,75,0.7496346816482251,55,True,2,1,0.0,False,0.6257769053481665,False,True,completed-run validation best,0.7450981295324607,0.0074925694712634884
+1,87,0.7364499343169852,67,True,"2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",18,0.0,False,0.6257769053481665,False,True,completed-run validation best,0.7450981295324607,0.0074925694712634884
+2,53,0.7492097726321716,47,True,2,1,0.021318089347280966,False,0.6257769053481665,False,False,partial observed best; NOT final,0.7450981295324607,0.0074925694712634884

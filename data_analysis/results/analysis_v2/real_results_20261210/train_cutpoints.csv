@@ -1,0 +1,6 @@
+feature,n_train_valid,q33,q67,source
+contrast,430,0.9205983244665088,1.5785515947236006,original frozen results/analysis/feature_bins_train.json
+speckle_proxy,430,0.04457275088701903,0.05679839479888057,original frozen results/analysis/feature_bins_train.json
+boundary_sharpness,430,0.03131828525751921,0.04784766905550855,original frozen results/analysis/feature_bins_train.json
+background_cv,430,0.1549338328420339,0.191554496235111,supplementary E0 only; train-only linear tertiles; exploratory
+edge_to_texture_ratio,430,1.5330999699037635,2.126760100530502,supplementary E0 only; train-only linear tertiles; exploratory

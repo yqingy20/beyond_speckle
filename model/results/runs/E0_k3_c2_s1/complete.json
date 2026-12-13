@@ -1,0 +1,24 @@
+{
+  "config": {
+    "epochs": 10,
+    "patience": 4,
+    "batch": 16,
+    "lr": 0.003,
+    "manifest": "aa615b2ceddd19813552f9c603ddad1849d70e6260a986db8c78795f1305fef3",
+    "code": "cacf9f0f12c0d7b0f9a51283ada8af889c12a836ba52719e585054181b30c428",
+    "device": "cpu",
+    "python": "3.12.12",
+    "torch": "2.2.2",
+    "numpy": "1.26.4",
+    "opencv": "5.0.0",
+    "threads": 2,
+    "arm": "E0",
+    "kernel": 3,
+    "clip": 2.0,
+    "seed": 1
+  },
+  "best_val": 0.5623640638364811,
+  "best_epoch": 10,
+  "run_id": "E0_k3_c2_s1",
+  "checkpoint_sha256": "54b57e833dfc30ae1ad4a71bdfd92e10fd9966d56df538103c8eb4755e01bb26"
+}

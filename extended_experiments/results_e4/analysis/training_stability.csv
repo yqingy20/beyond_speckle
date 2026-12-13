@@ -1,0 +1,6 @@
+run_id,best_val,best_epoch,epochs_run,seed,all_background,terminal_collapse,empty_epochs,trailing_empty_epochs
+E4_s0,0.755190937727696,77,107,0,False,False,[1],0
+E4_s1,0.7615778519427221,88,118,1,False,False,"[1, 2]",0
+E4_s2,0.752667757589241,70,100,2,False,False,[],0
+E4_s3,0.7532900374001421,109,139,3,False,False,[],0
+E4_s4,0.7566779666988688,56,86,4,False,False,[],0

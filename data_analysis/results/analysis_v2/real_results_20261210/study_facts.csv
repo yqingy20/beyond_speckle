@@ -1,0 +1,14 @@
+fact,value,source
+source_pairs,629.0,data/audit_log.csv
+retained_images,615.0,data/manifest.csv
+content_groups,484.0,data/manifest.csv
+excluded_images,14.0,data/audit_log.csv
+excluded_conflict_groups,6.0,results/analysis_v2/excluded_images.csv
+test_images,92.0,data/manifest.csv
+test_groups,92.0,data/manifest.csv
+seeds,3.0,selected_configurations.csv
+reported_model_parameters,30777.0,Qingyu PDF p4; checked analytically from source without execution
+network_input_side,256.0,Qingyu PDF p4 / dataset.py
+average_pool_stem_width,4.0,Qingyu PDF p4 / model.py
+learned_grid_side,64.0,Qingyu PDF p4 / model.py
+prediction_threshold,0.5,Qingyu PDF p4 / dataset.py

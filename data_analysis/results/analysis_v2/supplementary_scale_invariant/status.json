@@ -1,0 +1,12 @@
+{
+  "status": "completed_supplementary_only",
+  "n_images": 615,
+  "arm_rows": 2460,
+  "paired_rows": 1845,
+  "missing_background_cv": 0,
+  "missing_edge_to_texture_ratio": 0,
+  "max_boundary_numerator_error_vs_primary": 9.71445146547012e-17,
+  "background_region_source": "E0 fixed across E0\u2013E3",
+  "preregistered": false,
+  "main_features_file_modified": false
+}

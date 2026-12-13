@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "images": 615,
+  "asset_checksums": 1251,
+  "preprocessing_reference_checks": 40,
+  "counts": {
+    "train": {
+      "benign": 288,
+      "malignant": 142
+    },
+    "val": {
+      "benign": 62,
+      "malignant": 31
+    },
+    "test": {
+      "benign": 62,
+      "malignant": 30
+    }
+  }
+}

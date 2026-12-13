@@ -1,0 +1,15 @@
+image_id,decision,reviewer,reason
+benign_102,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_13,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_234,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_240,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_255,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_261,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_277,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_323,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_330,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_6,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+benign_69,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+malignant_196,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+malignant_65,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained
+malignant_67,retain_with_overlay_flag,visual review,no gross mask misalignment; overlays retained

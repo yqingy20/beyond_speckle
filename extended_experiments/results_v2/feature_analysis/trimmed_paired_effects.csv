@@ -1,0 +1,10 @@
+comparison,removed_largest_absolute_effects,n_retained,mean_delta,excluded_image_ids
+E1-E0,0,92,-0.005417008656921402,
+E1-E0,2,90,0.0006788888704599381,benign_349;benign_345
+E1-E0,5,87,0.0014331168105214582,benign_349;benign_345;benign_335;benign_32;malignant_11
+E2-E0,0,92,-0.010352999036922219,
+E2-E0,2,90,-0.004080125164275334,benign_349;malignant_11
+E2-E0,5,87,-0.0031250449713197182,benign_349;malignant_11;benign_337;malignant_196;benign_377
+E3-E0,0,92,-0.014482656163450793,
+E3-E0,2,90,-0.005553345196306755,benign_349;benign_361
+E3-E0,5,87,-0.004449781861091786,benign_349;benign_361;benign_337;benign_369;benign_88

@@ -1,0 +1,7 @@
+split,class_label,n_images,n_groups
+test,benign,62,62
+test,malignant,30,30
+train,benign,288,177
+train,malignant,142,122
+val,benign,62,62
+val,malignant,31,31

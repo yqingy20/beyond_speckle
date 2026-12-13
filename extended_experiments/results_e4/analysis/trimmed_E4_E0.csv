@@ -1,0 +1,7 @@
+split,trim_n,n_remaining,mean,removed_ids
+test,0,92,-0.001719095938908643,
+test,2,90,-0.0014934573142635678,benign_377;benign_166
+test,5,87,0.001057685973888018,benign_377;benign_166;malignant_11;benign_345;benign_349
+val,0,93,-0.0027584517018631053,
+val,2,91,-0.003437666371424678,benign_418;benign_317
+val,5,88,-0.0013792117958011123,benign_418;benign_317;benign_147;malignant_63;malignant_40

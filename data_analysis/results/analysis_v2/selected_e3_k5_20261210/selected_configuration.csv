@@ -1,0 +1,13 @@
+arm,seed,run_id,median_kernel,clahe_clip,selection_source,selection_winner_run_id,selection_winner_val_dice
+E0,0,E0_k3_c2_s0,3,2.0,recorded seed-0 validation Dice,E0_k3_c2_s0,0.5957769053481666
+E0,1,E0_k3_c2_s1,3,2.0,recorded seed-0 validation Dice,E0_k3_c2_s0,0.5957769053481666
+E0,2,E0_k3_c2_s2,3,2.0,recorded seed-0 validation Dice,E0_k3_c2_s0,0.5957769053481666
+E1,0,E1_k3_c2_s0,3,2.0,recorded seed-0 validation Dice,E1_k3_c2_s0,0.6043977440921996
+E1,1,E1_k3_c2_s1,3,2.0,recorded seed-0 validation Dice,E1_k3_c2_s0,0.6043977440921996
+E1,2,E1_k3_c2_s2,3,2.0,recorded seed-0 validation Dice,E1_k3_c2_s0,0.6043977440921996
+E2,0,E2_k3_c2_s0,3,2.0,recorded seed-0 validation Dice,E2_k3_c2_s0,0.589652354095959
+E2,1,E2_k3_c2_s1,3,2.0,recorded seed-0 validation Dice,E2_k3_c2_s0,0.589652354095959
+E2,2,E2_k3_c2_s2,3,2.0,recorded seed-0 validation Dice,E2_k3_c2_s0,0.589652354095959
+E3,0,E3_k5_c2_s0,5,2.0,recorded seed-0 validation Dice,E3_k5_c2_s0,0.6057020883337291
+E3,1,E3_k5_c2_s1,5,2.0,recorded seed-0 validation Dice,E3_k5_c2_s0,0.6057020883337291
+E3,2,E3_k5_c2_s2,5,2.0,recorded seed-0 validation Dice,E3_k5_c2_s0,0.6057020883337291

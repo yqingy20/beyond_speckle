@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "E4_LOCK_sha256": "101ea91ed531bf9204e1a3b240e276851a0fb354163fa8e75ab139c85f3984ee",
+  "png_metric_rows": 925,
+  "checkpoint_replays": 5,
+  "replays": [
+    {
+      "run_id": "E4_s0",
+      "device": "cuda",
+      "images": 16,
+      "max_differing_fraction": 0.0
+    },
+    {
+      "run_id": "E4_s1",
+      "device": "cuda",
+      "images": 16,
+      "max_differing_fraction": 0.0
+    },
+    {
+      "run_id": "E4_s2",
+      "device": "cuda",
+      "images": 16,
+      "max_differing_fraction": 0.0
+    },
+    {
+      "run_id": "E4_s3",
+      "device": "cuda",
+      "images": 16,
+      "max_differing_fraction": 0.0
+    },
+    {
+      "run_id": "E4_s4",
+      "device": "cuda",
+      "images": 16,
+      "max_differing_fraction": 0.0
+    }
+  ],
+  "protected_files_checked": 6669
+}

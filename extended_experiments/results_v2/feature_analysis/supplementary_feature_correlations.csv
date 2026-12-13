@@ -1,0 +1,13 @@
+comparison,feature,unit,n,spearman_rho,exploratory_p,family,interpretation,p_holm_within_family_unit,holm_family_size
+E1-E0,background_cv,image,92,-0.014626327389300739,0.8899400722199341,supplementary_6_tests,exploratory association; not causal; GT-conditioned,1.0,6
+E1-E0,background_cv,content_group_mean,92,-0.014626327389300739,0.8899400722199341,supplementary_6_tests,exploratory association; not causal; GT-conditioned,1.0,6
+E1-E0,edge_to_texture_ratio,image,92,-0.12687452799654764,0.22813528650803233,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6
+E1-E0,edge_to_texture_ratio,content_group_mean,92,-0.12687452799654764,0.22813528650803233,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6
+E2-E0,background_cv,image,92,-0.012499422036588936,0.9058651145257186,supplementary_6_tests,exploratory association; not causal; GT-conditioned,1.0,6
+E2-E0,background_cv,content_group_mean,92,-0.012499422036588936,0.9058651145257186,supplementary_6_tests,exploratory association; not causal; GT-conditioned,1.0,6
+E2-E0,edge_to_texture_ratio,image,92,0.14929950834579164,0.15548381679316403,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6
+E2-E0,edge_to_texture_ratio,content_group_mean,92,0.14929950834579164,0.15548381679316403,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6
+E3-E0,background_cv,image,92,0.1463557480387775,0.16388909049982514,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6
+E3-E0,background_cv,content_group_mean,92,0.1463557480387775,0.16388909049982514,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6
+E3-E0,edge_to_texture_ratio,image,92,0.15187337206972548,0.14840203286286158,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6
+E3-E0,edge_to_texture_ratio,content_group_mean,92,0.15187337206972548,0.14840203286286158,supplementary_6_tests,exploratory association; not causal; GT-conditioned,0.8904121971771695,6

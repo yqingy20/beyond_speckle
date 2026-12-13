@@ -1,0 +1,11 @@
+comparison,feature,unit,n,spearman_rho,exploratory_p,family,interpretation,p_holm_within_family_unit
+E3-E0,relative_pct_contrast,image,92,0.06533298398656041,0.5360839918919067,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_contrast,content_group_mean,92,0.06533298398656041,0.5360839918919067,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_speckle_proxy,image,92,-0.1222816454233004,0.24555583298080286,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_speckle_proxy,content_group_mean,92,-0.1222816454233004,0.24555583298080286,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_boundary_sharpness,image,92,-0.02865157283109597,0.7863030316338852,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_boundary_sharpness,content_group_mean,92,-0.02865157283109597,0.7863030316338852,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_background_cv,image,92,-0.09734445078063592,0.35594264624739835,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_background_cv,content_group_mean,92,-0.09734445078063592,0.35594264624739835,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_edge_to_texture_ratio,image,92,0.024952607000292833,0.8133540077454766,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0
+E3-E0,relative_pct_edge_to_texture_ratio,content_group_mean,92,0.024952607000292833,0.8133540077454766,kernel_change_5_tests,exploratory association; not causal; GT-conditioned,1.0

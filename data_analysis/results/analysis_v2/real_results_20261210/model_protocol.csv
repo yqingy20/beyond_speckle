@@ -1,0 +1,8 @@
+component,recorded_method
+Optimizer,AdamW; learning rate/batch/patience in selected_configurations.csv; weight decay 0.01
+Loss,Mean BCE with logits + 1 minus mean per-image soft Dice; smoothing 1 in numerator and denominator
+Architecture,Encoder channels 4/8/16; bottleneck 32; two convs per block; GroupNorm(2); ReLU; bilinear decoder; fixed average-pooling stem
+Geometry,"Aspect-preserving resize to fit 256 square; image INTER_AREA, mask nearest; symmetric zero padding; odd extra pixel bottom/right"
+Train augmentation,Paired horizontal flip p=0.5; rotation -8 to +8 deg; isotropic scale 0.92–1.08; image-only gain 0.90–1.10
+Evaluation,"Deterministic geometry; sigmoid then unpad, bilinear native resize, threshold >=0.5; empty-prediction precision=0"
+Checkpoint,Earliest epoch attaining highest native validation Dice; selected independently within each arm/seed; no test selection

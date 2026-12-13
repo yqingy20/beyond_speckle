@@ -1,0 +1,351 @@
+{
+  "status": "passed",
+  "strict_result": "failed; retained independently in windows_qingyu_data_verify_strict.log",
+  "images": 615,
+  "asset_checksums": 1251,
+  "counts": {
+    "train": {
+      "benign": 288,
+      "malignant": 142
+    },
+    "val": {
+      "benign": 62,
+      "malignant": 31
+    },
+    "test": {
+      "benign": 62,
+      "malignant": 30
+    }
+  },
+  "preprocessing_exact_matches": 20,
+  "preprocessing_tolerance_matches": 20,
+  "max_abs_diff": 1,
+  "max_different_pixel_fraction": 0.0007166241721104959,
+  "reference_supplement_sha256": "d013a608c1b74b713f3c5938a5e741166891fdb59246f38360d6788e315132e7",
+  "thresholds": {
+    "max_abs_diff": 2,
+    "max_different_pixel_fraction": 0.01
+  },
+  "details": [
+    {
+      "image_id": "benign_1",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_1",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_1",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 3.4000498673980554e-05,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_1_E2.png",
+      "reference_png_sha256": "11dacf642fb6fde5fbdb5ed38abdc5d84f5018a4698b26cd229824fc325ee9db"
+    },
+    {
+      "image_id": "benign_1",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 4.155616504597623e-05,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_1_E3.png",
+      "reference_png_sha256": "5510bf9db454c6d6c9eb8b89baf8dcb8b2c621d698bdcd84200fb9d447740141"
+    },
+    {
+      "image_id": "benign_10",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_10",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_10",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.00013515035476968128,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_10_E2.png",
+      "reference_png_sha256": "3773a3206bad7a6c75566df755543677208456c8ab0d3ffd4b00ac9e22e4f429"
+    },
+    {
+      "image_id": "benign_10",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 9.510580520829422e-05,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_10_E3.png",
+      "reference_png_sha256": "4e008c2a316f91622fbe16aa9285cf8a9dc54e69735810bf0699474508a22ab5"
+    },
+    {
+      "image_id": "benign_101",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_101",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_101",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.0004318454068547009,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_101_E2.png",
+      "reference_png_sha256": "5322183bbc3d58ba36e999809d0e904d157bb664d0c20031721dd5cd70bbfa56"
+    },
+    {
+      "image_id": "benign_101",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.0004994386009710889,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_101_E3.png",
+      "reference_png_sha256": "ed744604ad54d3aa222f869d8e518de7ea2ce8a510947c2d27462c27d2c38a89"
+    },
+    {
+      "image_id": "benign_102",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_102",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_102",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.00017324300563686197,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_102_E2.png",
+      "reference_png_sha256": "cefdfa5314e705dd8e93e51b109aca5d2b13a734b8f43b9ae80ec2329e470636"
+    },
+    {
+      "image_id": "benign_102",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.00021978590267363087,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_102_E3.png",
+      "reference_png_sha256": "dc4831e48cd6803396ce9761a4fa6d695128bc82726a5e90070b3f9fff09329f"
+    },
+    {
+      "image_id": "benign_104",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_104",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "benign_104",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 5.343949980628181e-05,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_104_E2.png",
+      "reference_png_sha256": "ed382baccd0888a0399ece27d13fdf4739e77d0593bf386f8bff6a3d2fa85033"
+    },
+    {
+      "image_id": "benign_104",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 5.121285398102007e-05,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/benign_104_E3.png",
+      "reference_png_sha256": "4da8c7106ee0956dd40f2e8179ec826c2f4a63eaea70518d69473009ce51b2fe"
+    },
+    {
+      "image_id": "malignant_1",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_1",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_1",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.0001489746817528361,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_1_E2.png",
+      "reference_png_sha256": "bb0729c7124150b51ee679a4f0a8d02bfa3cd5924c8697f6e67bb792c251d395"
+    },
+    {
+      "image_id": "malignant_1",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.0003091224646371349,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_1_E3.png",
+      "reference_png_sha256": "38c3e18c92bae1f8173302935c7ad68e034a35c7d82d7de65cc4c8e48849413e"
+    },
+    {
+      "image_id": "malignant_10",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_10",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_10",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.00015421389467190993,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_10_E2.png",
+      "reference_png_sha256": "cc78ebc952756557ff45d7ecbcad13c9f0850ae169e5e6132e8807777e2d5546"
+    },
+    {
+      "image_id": "malignant_10",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.00016522917286276065,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_10_E3.png",
+      "reference_png_sha256": "0499a8f469ec7ffaac1236409b17542d60ef67fa2bc0dfa26f029410902d6a07"
+    },
+    {
+      "image_id": "malignant_100",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_100",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_100",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.0006411900487304436,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_100_E2.png",
+      "reference_png_sha256": "f7778ded54e515431fdddff97a0e2329e7eaee326207b98fc8d390bfb9124c6b"
+    },
+    {
+      "image_id": "malignant_100",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.0007166241721104959,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_100_E3.png",
+      "reference_png_sha256": "a8f7bd5e2d6e7e84f3e39131fa9d4654f9c27554baeec096f66926db551dc090"
+    },
+    {
+      "image_id": "malignant_101",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_101",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_101",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.00038290346173092626,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_101_E2.png",
+      "reference_png_sha256": "3f49b7fbf60cb304738a6a3a93c033b3087778dd725c9ad5162ba95ec2f1429e"
+    },
+    {
+      "image_id": "malignant_101",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.00027350247266494734,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_101_E3.png",
+      "reference_png_sha256": "592ecdfddf44031465002cf498284b1e8c0fd22fb096a4d6f7ded6e0f30ae1e5"
+    },
+    {
+      "image_id": "malignant_104",
+      "arm": "E0",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_104",
+      "arm": "E1",
+      "mode": "exact",
+      "max_abs_diff": 0,
+      "different_pixel_fraction": 0.0
+    },
+    {
+      "image_id": "malignant_104",
+      "arm": "E2",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.0002594308598488724,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_104_E2.png",
+      "reference_png_sha256": "5e405a469fe6f046f391d2721b5aa6aaabb56f98281e4ad21bd2a2a8c4f76b60"
+    },
+    {
+      "image_id": "malignant_104",
+      "arm": "E3",
+      "mode": "tolerance",
+      "max_abs_diff": 1,
+      "different_pixel_fraction": 0.000299624373346585,
+      "reference_png": "Yishan/data/metadata/preprocess_reference_pixels/malignant_104_E3.png",
+      "reference_png_sha256": "dc2f82027ce45f21bc35cb3503f7100b7aec55e57a7c69795d5271aa81554f3a"
+    }
+  ]
+}

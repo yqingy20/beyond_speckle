@@ -1,0 +1,17 @@
+{
+  "record_id": 21128640,
+  "record_url": "https://zenodo.org/records/21128640",
+  "doi": "10.5281/zenodo.21128640",
+  "release": "v1",
+  "publication_date": "2026-07-02",
+  "license": "CC-BY-4.0",
+  "download_url": "https://zenodo.org/api/records/21128640/files/BUSI.zip/content",
+  "filename": "BUSI.zip",
+  "downloaded_at_utc": "2026-12-03T20:11:16.719434+00:00",
+  "bytes": 161657476,
+  "expected_bytes": 161657476,
+  "expected_md5": "c6d336ffa4b0314b1488c7e4c686d7d8",
+  "actual_md5": "c6d336ffa4b0314b1488c7e4c686d7d8",
+  "sha256": "f2277a5a16c4fb0314c719eff7ce388fd4086f4aef5badca467c00b2546e05d5",
+  "checksum_verified": true
+}

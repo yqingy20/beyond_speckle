@@ -1,0 +1,2 @@
+# Preserve frozen source, lock, data and result bytes on every platform.
+* -text

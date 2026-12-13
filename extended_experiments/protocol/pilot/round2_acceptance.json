@@ -1,0 +1,11 @@
+{
+  "passed": false,
+  "mean_best_val": 0.503434339177358,
+  "sd_best_val": 0.4359869766872814,
+  "minimum_mean": 0.6257769053481665,
+  "sd_rule": "sample SD ddof=1 <0.03",
+  "plateau_rule": "cummax[-1]-cummax[-21] <0.01",
+  "no_empty_rule": "epoch>=2: val_dice>0 and val_pos_frac>0",
+  "best_epoch_rule": "best_epoch>=30",
+  "test_inference": false
+}

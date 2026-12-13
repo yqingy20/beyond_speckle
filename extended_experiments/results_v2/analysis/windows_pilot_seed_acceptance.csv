@@ -1,0 +1,10 @@
+round,seed,epochs,run_completed,best_val,best_epoch,empty_epochs_after1,nonfinite_free,final20_cumulative_best_gain,seed_passed,strict_round_passed
+1,0,75,True,0.7496346816482251,55,2,True,0.0,False,False
+1,1,87,True,0.7364499343169852,67,"2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",True,0.0,False,False
+1,2,53,False,0.7492097726321716,47,2,True,0.021318089347280966,False,False
+2,0,102,True,0.7553599403104941,72,,True,0.0,True,False
+2,1,31,True,0.0,1,"2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31",True,0.0,False,False
+2,2,97,True,0.7549430772215797,67,,True,0.0,True,False
+3,0,125,True,0.75889109627707,95,,True,0.0,True,False
+3,1,98,True,0.7547103202732447,68,2,True,0.0,False,False
+3,2,114,True,0.7611631023710407,84,,True,0.0,True,False

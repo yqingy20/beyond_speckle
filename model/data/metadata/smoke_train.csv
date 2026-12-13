@@ -1,0 +1,11 @@
+image_id,image_path,mask_path,class_label,group_id,split,orig_h,orig_w
+benign_1,data/processed/images/benign_1.png,data/processed/masks/benign_1.png,benign,grp_ef69da89129f,train,471,562
+benign_10,data/processed/images/benign_10.png,data/processed/masks/benign_10.png,benign,grp_059faf58e9e2,train,585,683
+benign_101,data/processed/images/benign_101.png,data/processed/masks/benign_101.png,benign,grp_65ee941a337f,train,473,563
+benign_102,data/processed/images/benign_102.png,data/processed/masks/benign_102.png,benign,grp_e335f1808cf0,train,610,634
+benign_104,data/processed/images/benign_104.png,data/processed/masks/benign_104.png,benign,grp_2bc38eb1f66a,train,578,777
+malignant_1,data/processed/images/malignant_1.png,data/processed/masks/malignant_1.png,malignant,grp_4d7629d2d06f,train,598,449
+malignant_10,data/processed/images/malignant_10.png,data/processed/masks/malignant_10.png,malignant,grp_4029dc88acad,train,393,462
+malignant_100,data/processed/images/malignant_100.png,data/processed/masks/malignant_100.png,malignant,grp_cdef61d39ac6,train,476,557
+malignant_101,data/processed/images/malignant_101.png,data/processed/masks/malignant_101.png,malignant,grp_1ecad9a430ae,train,559,883
+malignant_104,data/processed/images/malignant_104.png,data/processed/masks/malignant_104.png,malignant,grp_3cebc71532d2,train,494,554

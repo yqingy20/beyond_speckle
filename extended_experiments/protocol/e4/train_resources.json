@@ -1,0 +1,9 @@
+{
+  "stage": "train",
+  "status": "completed",
+  "wall_seconds": 1873.3129999999983,
+  "process_cpu_seconds": 1859.984375,
+  "peak_allocated_bytes": 1724034048,
+  "peak_reserved_bytes": 2218786816,
+  "ended_utc": "2026-12-12T16:51:20.820755+00:00"
+}

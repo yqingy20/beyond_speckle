@@ -1,0 +1,53 @@
+{
+  "results_source": {
+    "kind": "directory",
+    "results_subdir": "results_v2",
+    "per_image_metrics_sha256": "a4daf04c94856707041c5cea3af47073dbbf5dbbccc10a60cbf01ba79f1b11ce",
+    "selection_json_sha256": "a2f3f3cf1697ab7a1fa342aa2ecd5f56aeef5c5dea976ba8183c5110f50f69c1"
+  },
+  "selection_locked_sha256": "10e7ca56b6bd316da9996578a8c874f2db906f7387a85bd46a9f7bcb034438c1",
+  "final_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selected_run_ids": [
+    "E0_k3_c2_s0",
+    "E0_k3_c2_s1",
+    "E0_k3_c2_s2",
+    "E0_k3_c2_s3",
+    "E0_k3_c2_s4",
+    "E1_k5_c2_s0",
+    "E1_k5_c2_s1",
+    "E1_k5_c2_s2",
+    "E1_k5_c2_s3",
+    "E1_k5_c2_s4",
+    "E2_k3_c2_s0",
+    "E2_k3_c2_s1",
+    "E2_k3_c2_s2",
+    "E2_k3_c2_s3",
+    "E2_k3_c2_s4",
+    "E3_k5_c2_s0",
+    "E3_k5_c2_s1",
+    "E3_k5_c2_s2",
+    "E3_k5_c2_s3",
+    "E3_k5_c2_s4"
+  ],
+  "primary_features": "immutable Yishan original E0 features; no Qingyu feature CSV",
+  "primary_cutpoints": "immutable original train-only tertiles",
+  "primary_holm_family_size": 9,
+  "primary_holm_family": "3 original descriptors x E1-E0,E2-E0,E3-E0; separate family per aggregation unit",
+  "supplementary": "E0 ratios in separate supplementary files and correction family",
+  "bootstrap_repetitions": 5000,
+  "bootstrap_seed": 20261203,
+  "bootstrap": "seed-average within image first; independent image resampling; equal-content-group mean sensitivity",
+  "seed_interval": "paired seed means; Student t n_seeds-1 df; no image resampling",
+  "uncertainty_scope": "conditional on selected configurations and trained models; does not include recipe/selection uncertainty",
+  "case_rule": "2 gains, 2 losses, 2 nearest zero; seed-average E3-E0; distinct content groups; image_id ties",
+  "display_seed": 0,
+  "case_scores": "case_all_seed_scores.csv; all seeds for E0\u2013E3 also labeled in panels",
+  "test_used_for_selection": false,
+  "model_inference_performed": false
+}

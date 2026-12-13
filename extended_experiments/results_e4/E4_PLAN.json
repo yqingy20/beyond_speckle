@@ -1,0 +1,123 @@
+{
+  "protocol": "E4 supplement, one fixed configuration, no search or selection",
+  "created_utc": "2026-12-12T16:06:31.571738+00:00",
+  "research_question": "What transformation does an end-to-end learnable residual frontend acquire, and how does E4 compare with original-input E0?",
+  "architecture": {
+    "front": "Conv2d(1,4,3,padding=1)->ReLU->Conv2d(4,1,3,padding=1)",
+    "connection": "x + front(x)",
+    "order": "U-Net enc/dec/head constructed before front",
+    "initialization": "last frontend weight and bias exactly zero; E0 backbone/initial prediction matched",
+    "parameters": 487790,
+    "added_parameters": 77
+  },
+  "recipe": {
+    "epochs": 150,
+    "patience": 30,
+    "batch": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "stem": 1,
+    "width": 16,
+    "schedule": "cosine",
+    "warmup": 3,
+    "grad_clip": 1.0,
+    "min_epochs": 30,
+    "threads": 2,
+    "manifest": "aa615b2ceddd19813552f9c603ddad1849d70e6260a986db8c78795f1305fef3",
+    "code": "f6ab3fce98c34d6a32839d19cb6f500462af136721a49a58ddff897f1a1a8d56",
+    "device": "cuda",
+    "python": "3.12.10",
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0"
+  },
+  "reference_selection_sha256": "10e7ca56b6bd316da9996578a8c874f2db906f7387a85bd46a9f7bcb034438c1",
+  "current_code_sha256": "52e265b0844c123b1e4cb84c68a474626f5a3464dd4e34cc39e553675755a0ac",
+  "source_sha256": {
+    "src/experiment.py": "6751f87d15993e4a19d4d9b4031cffa93d675f61a9f434629ddc5eaaec7c504b",
+    "src/model.py": "b8e6d8ced744ce0915467a41c8048ef965da6016b7685eb0778601e78c0a899a",
+    "src/data/dataset.py": "2aa69625a4a5e890ff6cf5bd98949dbea44bd4904517f3416a1cc9e9f67121a9",
+    "src/data/preprocess.py": "d773b5c9fe6bfc5119e4a72eeacef5f95e2616aed7829a439d69e5ef3847d3ea",
+    "src/experiment_e4.py": "4257b77b3e721af480f39f8d27358cc73e46b40428bb9cabe77da7360d5518c0"
+  },
+  "environment_sha256": "7495ee9294b4d5476340240916115ac1fd728771d2ab3c57f85f0124136a3948",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "final_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": "none; every declared seed is reported",
+  "primary_comparison": "E4-E0",
+  "secondary_comparisons": [
+    "E4-E1",
+    "E4-E2",
+    "E4-E3"
+  ],
+  "harmonized_comparisons": [
+    "E1-E0",
+    "E2-E0",
+    "E3-E0"
+  ],
+  "intervals": {
+    "primary": "independent resampling with replacement of image and matched-seed axes; mean of sampled delta matrix",
+    "bootstrap": "5000 repetitions, RNG20261203; percentile 95%; sorted image_id and seeds",
+    "sensitivities": [
+      "seed-averaged independent-image bootstrap",
+      "paired-seed Student t, df4"
+    ],
+    "subsets": [
+      "all",
+      "benign",
+      "malignant"
+    ],
+    "splits": [
+      "val",
+      "test"
+    ]
+  },
+  "reproduction": {
+    "seed": 0,
+    "epoch_cap": 5,
+    "schedule_horizon": 150,
+    "gate": "max absolute native validation Dice difference <=0.001 across all first5 epochs",
+    "diagnostics": "all numeric history fields compared, excluding seconds from scientific gating; no rows omitted"
+  },
+  "failure_policy": "Retain every scientific failure with its actual score; no rerun, deletion or seed replacement. Stop after a second all-background or terminal-collapse run.",
+  "collapse_definition": "all recorded epochs empty, or final >=patience consecutive empty validation epochs after a nonempty epoch; transient warmup empties listed separately",
+  "frontend_analysis": {
+    "cohort": 615,
+    "ratio": "L2(front(x))/L2(x) on valid letterbox rectangle only",
+    "descriptors": "existing learned_stem1 frozen feature API; nearest-even uint8 of clipped255*(x+front(x)); original mask support; clipping/missingness reported",
+    "representative_images": "original representative_train_images.csv low/medium/high, unchanged",
+    "visualization": "all5 seeds, shared symmetric residual colorbar; first4 3x3 kernels"
+  },
+  "reporting": "Report regardless of outcome; no structure/recipe modification using test results",
+  "test_inference_before_plan_or_lock": false,
+  "protected_files_checked": 6669,
+  "amended_utc": "2026-12-12T16:19:31.782152+00:00",
+  "reproduction_deviation": {
+    "user_approved": true,
+    "strict_original_gate_passed": false,
+    "approval_sha256": "c105db691866149965c35b374f557980d9a7c86a71b9e2b55659b94cd2f1c7b2",
+    "previous_plan_sha256": "788dc3e1d6c9083bbc6224b7ac2501643c27d75ccf8a765607ad8c6b342222c0",
+    "approved_difference": 0.01924472102258945,
+    "same_machine_first5_max_differences": {
+      "0": 0.039348364440252914,
+      "1": 0.0531202787794367,
+      "2": 0.01766198318583667
+    },
+    "same_machine_max_best_val_difference": 0.006901505181744927,
+    "statement": "E0 reproduction difference0.0192 lies within the observed overall same-GPU repeated-training variability; continuation as a GPU nondeterminism deviation explicitly approved by user. Original gate remains unmet; no unique mechanism is inferred.",
+    "reason": "The originally requested roughly1e-3 gate did not account for the existing same-hardware baseline; CPU bitwise tests establish the E0 implementation is unchanged",
+    "training_math_recipe_and_structure_unchanged": true
+  }
+}

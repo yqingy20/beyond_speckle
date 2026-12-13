@@ -1,0 +1,7 @@
+{
+  "q33": 0.9205983244665088,
+  "q67": 1.5785515947236006,
+  "n_train_valid": 430,
+  "quantile_method": "linear",
+  "selection": "closest to within-bin median, image_id tie-break, distinct groups"
+}

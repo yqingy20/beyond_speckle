@@ -1,0 +1,19 @@
+{
+  "route": "A: validation-selected pipelines",
+  "bootstrap_repetitions": 5000,
+  "bootstrap_rng_seed": 20261203,
+  "bootstrap_algorithm": "sorted content groups; uniform integer draws with replacement; retain within-group image multiplicity; image-weighted mean",
+  "paired_unit": "matched image and seed; average seed differences within image first",
+  "ci_scope": "conditional on the 12 trained selected models; no new-training or selection uncertainty",
+  "case_rule": "2 largest positive; 2 most negative; 2 closest to zero after exclusions; distinct groups; image_id tie-break; fixed display seed 0",
+  "secondary_contrasts": "E3-E1 and E3-E2 exploratory selected-pipeline contrasts, not single-operation causal ablations",
+  "test_used_for_parameter_selection": false,
+  "no_retraining": true,
+  "prior_results_unchanged": true,
+  "feature_source": "Yishan original_features.csv + E0 supplementary; never teammate features.csv",
+  "model_results_source": {
+    "kind": "directory",
+    "per_image_metrics_sha256": "3314622e8ba49cf00d5169e8d176b991a7bfafe866e9b9c3dc3daaac7bd98532",
+    "selection_json_sha256": "9cb6f9e0816316370883748c12bcb7969cf569fa3b2d28015964b1e3ad3f4bb5"
+  }
+}

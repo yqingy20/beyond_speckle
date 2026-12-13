@@ -1,0 +1,13 @@
+check,value
+tests_passed,49
+subtests_passed,11
+prior_files_unchanged,3928
+pdf_pages_reviewed,23
+notebook_code_cells,15
+notebook_sections,15
+preprocess_exact_reference_matches,40
+figures_reviewed,12
+full_precision_numeric_checks_consistent,187
+PDF_numeric_cells_consistent,49
+report_consistency_rows,250
+intentional_feature_definition_differences,9

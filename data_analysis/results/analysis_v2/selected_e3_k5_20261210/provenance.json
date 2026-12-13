@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-10",
+  "purpose": "Align image-only descriptors with existing validation-selected E3",
+  "selection_json_sha256": "9cb6f9e0816316370883748c12bcb7969cf569fa3b2d28015964b1e3ad3f4bb5",
+  "selected_e3_run_ids": [
+    "E3_k5_c2_s0",
+    "E3_k5_c2_s1",
+    "E3_k5_c2_s2"
+  ],
+  "settings": {
+    "E0": "identity",
+    "E1": "median 3",
+    "E2": "CLAHE clip 2 grid 8x8",
+    "E3": "median 5 then CLAHE clip 2 grid 8x8"
+  },
+  "opencv": "5.0.0",
+  "numpy": "2.4.6",
+  "pandas": "3.0.3",
+  "cohort_size": 615,
+  "recomputed_arm": "E3",
+  "reused_arms": [
+    "E0",
+    "E1",
+    "E2"
+  ],
+  "test_used_for_parameter_selection": false,
+  "new_model_training": false,
+  "reference_group_for_kernel_comparison": "old E3 median 3, not E0",
+  "native_resolution": true,
+  "mask": "original frozen GT, unprocessed",
+  "supplementary_support": "fixed once from E0, shared across all arms",
+  "input_sha256": {
+    "data/manifest.csv": "aa615b2ceddd19813552f9c603ddad1849d70e6260a986db8c78795f1305fef3",
+    "data/metadata/freeze_v1.json": "dbb399edfbb2ddf925f08b0199658e5cd2a57f2cc1047d6fbb3997eeaddd941b",
+    "src/data/preprocess.py": "d773b5c9fe6bfc5119e4a72eeacef5f95e2616aed7829a439d69e5ef3847d3ea",
+    "src/analysis/features.py": "0920442ddce3bc364257146c00a3b2fad364063b43ee6b575daa240f7c9808e3",
+    "src/analysis/scale_invariant_v2.py": "465d8fb305f7f1a660da538ac9edf14fb2cf48cb532fc1e0ada1c5682f868b8a",
+    "results/analysis_v2/features_e0_e3.csv": "4af8ac984bfa0ca9ffd4721ff0d328419dd4adb62db77037c6cf581c8071dbee",
+    "results/analysis_v2/supplementary_scale_invariant/per_image_metrics.csv": "f9eea251673fa4e76897cd191b57839d97e41051f8573db8199485fa69a01748",
+    "results/analysis_v2/representative_train_images.csv": "aa5eb6f1027daa6198078467dde9e06cbb32a839c9cee3a1393e253d8c671261"
+  },
+  "table_rows": {
+    "primary_features_e0_e3_selected": 2460,
+    "supplementary_features_e0_e3_selected": 2460,
+    "primary_paired_changes_vs_e0": 1845,
+    "supplementary_paired_changes_vs_e0": 1845,
+    "paired_change_summary": 180,
+    "e3_k3_vs_k5_changes": 615,
+    "e3_k3_vs_k5_summary": 60,
+    "supplementary_component_change_summary": 12,
+    "pixel_computation_checks": 615,
+    "slide_plot_values": 15
+  },
+  "missing_primary_values": {
+    "contrast": 0,
+    "speckle_proxy": 0,
+    "boundary_sharpness": 0
+  },
+  "missing_supplementary_values": {
+    "background_cv": 0,
+    "edge_to_texture_ratio": 0
+  },
+  "pixel_checks_passed": 615,
+  "model_results_source": {
+    "kind": "directory or zip of the model project",
+    "per_image_metrics_sha256": "3314622e8ba49cf00d5169e8d176b991a7bfafe866e9b9c3dc3daaac7bd98532",
+    "selection_json_sha256": "9cb6f9e0816316370883748c12bcb7969cf569fa3b2d28015964b1e3ad3f4bb5"
+  }
+}

@@ -1,0 +1,4 @@
+image_id,image_path,mask_path,class_label,group_id,split,orig_h,orig_w,contrast,speckle_proxy,boundary_sharpness,validity_note,ring_pixels,background_patches,contrast_bin,distance,target_stratum_median,n_train_in_stratum
+benign_298,data/processed/images/benign_298.png,data/processed/masks/benign_298.png,benign,grp_990819e969af,train,391,466,0.7304280369283901,0.0628732506133092,0.0326268648367609,ok,3170,630,low,6.790718926996675e-05,0.7304959441176601,144
+malignant_146,data/processed/images/malignant_146.png,data/processed/masks/malignant_146.png,malignant,grp_c57b7720b167,train,432,575,1.1537248055105138,0.0556985778617479,0.0261623356907311,ok,7975,637,medium,0.0,1.1537248055105138,143
+malignant_185,data/processed/images/malignant_185.png,data/processed/masks/malignant_185.png,malignant,grp_e6eadd5dce33,train,582,694,2.0322832090046057,0.0401606501681866,0.0209240445572674,ok,12470,1191,high,0.0,2.0322832090046057,143

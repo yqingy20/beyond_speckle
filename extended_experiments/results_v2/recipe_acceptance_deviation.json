@@ -1,0 +1,47 @@
+{
+  "strict_pilot_passed": false,
+  "user_approved": true,
+  "user_decision": "Accept round 3 recipe",
+  "source": "Explicit user supervision P3 to P4, 2026-12-12",
+  "deviation": "Prespecified criterion1 not satisfied: seed1 epoch2 had zero validation Dice and zero positive fraction during warmup (lr0.0002).",
+  "other_criteria_satisfied": true,
+  "recipe_determined_on": "E0 train/validation only",
+  "no_test_selection": true,
+  "mean_best_val": 0.7582548396404518,
+  "sd_best_val": 0.0032731049602998676,
+  "recipe": {
+    "epochs": 150,
+    "patience": 30,
+    "batch": 16,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "stem": 1,
+    "width": 16,
+    "schedule": "cosine",
+    "warmup": 3,
+    "grad_clip": 1.0,
+    "min_epochs": 30,
+    "threads": 2,
+    "manifest": "aa615b2ceddd19813552f9c603ddad1849d70e6260a986db8c78795f1305fef3",
+    "code": "f6ab3fce98c34d6a32839d19cb6f500462af136721a49a58ddff897f1a1a8d56",
+    "device": "cuda",
+    "python": "3.12.10",
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0"
+  },
+  "selection_seeds": [
+    0,
+    1,
+    2
+  ],
+  "final_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "environment_v2_sha256": "6973c1e3b5694adbdc493524f90eeebde229f96135618c371cb6ee485644a671",
+  "grid_final_collapse_policy": "Retain all actual runs, including all-background or collapsed runs. Use actual best_val in mean validation selection and all analyses. No retraining, seed substitution or deletion for scientific failure."
+}

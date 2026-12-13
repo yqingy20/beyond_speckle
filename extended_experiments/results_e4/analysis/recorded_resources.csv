@@ -1,0 +1,11 @@
+source,stage,status,wall_seconds,CPU_seconds
+analysis_resources.json,src.analysis_e4,completed,17.860000000000582,11.890625
+eval_resources.json,eval,completed,15.15599999999904,14.734375
+figures_final_resources.json,src.figures_e4,completed,3.686999999998079,3.40625
+figures_resources.json,src.figures_e4,completed,4.0790000000015425,3.546875
+frontend_resources.json,src.frontend_e4,completed,33.375,32.65625
+plan_resources.json,plan,completed,3.9690000000009604,3.828125
+report_resources.json,src.report_e4,completed,8.0470000000023,6.8125
+repro_resources.json,repro,failed,24.34400000000096,23.375
+train_resources.json,train,completed,1873.3129999999983,1859.984375
+verify_resources.json,src.verify_e4,completed,30.84400000000096,18.421875

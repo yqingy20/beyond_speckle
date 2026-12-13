@@ -1,0 +1,14 @@
+{
+  "cohort": 615,
+  "models": 5,
+  "ratio": "L2 residual / L2 original, valid letterbox rectangle only, float64 norms",
+  "descriptor_API": "unchanged Yishan/src/analysis/features.py",
+  "descriptor_quantization": "nearest-even round255*x, clip[0,255], uint8",
+  "descriptor_support": "unchanged letterbox nearest-neighbor GT; descriptor sensitivity only",
+  "model_transform": "raw float32 x+front(x) is not clipped for network inference; clipping is only the existing frozen descriptor API approximation",
+  "clipping": "fraction reported within valid rectangle; full256grid passed to frozen descriptor API as in learned_stem1",
+  "baseline": "immutable results_v2 learned_stem1 E0 descriptors and E1/E2/E3 shifts",
+  "representative_source": "immutable representative_train_images.csv",
+  "test_used_for_model_choice": false,
+  "protected_files_checked": 6669
+}
